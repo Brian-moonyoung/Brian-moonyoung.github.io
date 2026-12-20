@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>이문영 포트폴리오</title>
+<meta name="claude:search" content="3D 게임 애니메이터 지망생의 개인 포트폴리오 웹사이트. 애니메이션 릴과 작업 영상, 자기소개, 이력, 연락처를 한 페이지에서 볼 수 있다. 3D 애니메이션 툴의 뷰포트와 타임라인을 닮은 그래파이트 화면에 키프레임 빨강 포인트, 스크롤에 따라 움직이는 플레이헤드 내비게이션이 있다.">
+<meta name="description" content="3D 게임 애니메이터 이문영의 포트폴리오 — 애니메이션 릴, 작업 영상, 자기소개서, 이력서">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1b1c1f;--panel:#232428;--panel2:#2a2b30;--line:#36383f;--ink:#efefec;--sub:#c3c5cb;--mute:#8d9098;--key:#ff5247;--x:#ff5247;--y:#7bd88f;--z:#5aa9ff;--sel:#ffc94a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.8 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;margin:0;line-height:1.1}
+h2{font-size:clamp(34px,4.6vw,50px)}
+h3{margin:0}
+a{color:inherit}
+.num{font-family:"Chakra Petch",monospace}
+.wrap{max-width:1220px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(72px,9vw,116px) 0}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--sub);margin:0 0 14px}
+.tag::before{content:"";width:11px;height:11px;background:var(--key);transform:rotate(45deg);border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:8px;font:inherit;font-size:16px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.btn:hover{border-color:var(--sub)}
+.btn.fill{background:var(--key);border-color:var(--key);color:#fff}
+.btn.fill:hover{background:#ff6b61}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:20;background:#141518;border-bottom:1px solid var(--line)}
+.bar .top{display:flex;align-items:center;gap:16px;height:48px}
+.bar b{font-family:"Black Han Sans";font-weight:400;font-size:20px;margin-right:auto;letter-spacing:.01em}
+.bar b i{font-style:normal;color:var(--key)}
+.bar .fc{font-size:14px;color:var(--mute);white-space:nowrap}
+.bar .fc span{color:var(--ink)}
+.tline{position:relative;height:40px;border-top:1px solid var(--line);background:repeating-linear-gradient(90deg,transparent 0 calc(2.5% - 1px),#2b2d33 calc(2.5% - 1px) 2.5%)}
+.tline .k{position:absolute;top:0;height:100%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;text-decoration:none;font-size:14px;font-weight:700;color:var(--sub);padding:0 6px;white-space:nowrap}
+.tline .k::before{content:"";width:10px;height:10px;transform:rotate(45deg);background:#5b5e66;border-radius:1px;flex:none}
+.tline .k.on{color:var(--ink)}
+.tline .k.on::before{background:var(--sel)}
+.tline .k:hover{color:var(--ink)}
+.ph{position:absolute;top:0;bottom:-1px;width:2px;background:var(--key);left:0;pointer-events:none}
+.ph::before{content:"";position:absolute;top:0;left:-5px;width:12px;height:8px;background:var(--key);border-radius:0 0 3px 3px}
+@media(max-width:620px){.tline .k span{display:none}.tline .k{gap:0}.bar .fc{display:none}}
+</style>
+<div class="bar">
+  <div class="wrap top"><b>MOONYOUNG<i>.</i></b><div class="fc num">FRAME <span id="fr">0000</span> / 0300</div></div>
+  <div class="wrap" style="padding:0">
+    <nav class="tline" id="tl" aria-label="섹션 이동">
+      <div class="ph" id="ph"></div>
+    </nav>
+  </div>
+</div>
+
+<style>
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,4vw,56px);align-items:center}
+.role{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:15px;color:var(--sub);margin-bottom:18px}
+.role i{width:8px;height:8px;border-radius:50%;background:var(--y)}
+.hero h1{font-size:clamp(64px,9.5vw,118px);letter-spacing:-.01em}
+.hero .en{font-family:"Chakra Petch";font-weight:700;font-size:clamp(18px,2vw,22px);color:var(--key);margin-top:10px;letter-spacing:.04em}
+.hero .lead{font-size:clamp(18px,1.7vw,20px);color:var(--sub);margin:24px 0 30px;max-width:24em;line-height:1.75}
+.hero .lead b{color:var(--ink);font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.vp{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.vp .hd{display:flex;align-items:center;gap:12px;padding:0 12px;height:38px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--mute);font-weight:500}
+.vp .hd b{color:var(--ink);font-weight:700}
+.vp .hd .r{margin-left:auto;display:flex;gap:6px}
+.vp .hd .r span{width:10px;height:10px;border-radius:50%;background:#3d3f46}
+.vp .ft{display:flex;align-items:center;gap:14px;padding:0 12px;height:38px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
+.vp .ft a{margin-left:auto;color:var(--sub);text-decoration:none;font-weight:700}
+.vp .ft a:hover{color:var(--ink)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="role"><i></i>3D 게임 애니메이터</div>
+    <h1>이문영</h1>
+    <div class="en">MOONYOUNG LEE</div>
+    <p class="lead">생명이 없는 에셋에 <b>움직임을 불어넣어</b>, 유저가 게임에 몰입하도록 돕는 애니메이터입니다.</p>
+    <div class="cta">
+      <a class="btn fill" href="#works">작업 영상 보기</a>
+      <a class="btn" href="#resume">이력 보기</a>
+    </div>
+  </div>
+  <div class="vp" id="reel">
+    <div class="hd"><b>Showreel 2026</b><span>Perspective · Shaded</span><div class="r"><span></span><span></span><span></span></div></div>
+    <div class="player" data-yt="FLyzbTxXYpo"></div>
+    <div class="ft num"><span>▶ 대표 작업 모음</span><a href="https://www.youtube.com/watch?v=FLyzbTxXYpo" target="_blank" rel="noopener">YouTube에서 보기 ↗</a></div>
+  </div>
+</div></header>
+
+<style>
+.player{position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;background:#0f1012}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.poster{position:absolute;inset:0;display:grid;place-items:center;width:100%;border:0;cursor:pointer;color:#fff;font:inherit;padding:0;background:#17181b center/cover no-repeat}
+.poster.grid{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:40px 40px;background-position:center}
+.poster::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.6))}
+.poster .pl{position:relative;width:70px;height:70px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;background:rgba(0,0,0,.35);transition:background .15s,transform .15s}
+.poster:hover .pl{background:var(--key);border-color:var(--key);transform:scale(1.06)}
+.poster .pl::after{content:"";border-left:19px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:6px}
+.poster .gz{position:absolute;left:14px;bottom:12px;width:44px;height:44px}
+.poster .safe{position:absolute;inset:7%;border:1px dashed rgba(255,255,255,.14);pointer-events:none}
+</style>
+
+<style>
+#works{background:#17181b;border-block:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:34px}
+.head p{margin:0;color:var(--sub)}
+.head a{color:var(--sub);font-weight:700;text-decoration:none;border-bottom:2px solid var(--key)}
+.head a:hover{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,22px)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:border-color .15s}
+.card:hover{border-color:var(--sel)}
+.card .body{padding:18px 20px 22px}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.card .meta span{font-size:13px;font-weight:700;padding:2px 9px;border-radius:4px;background:var(--panel2);border:1px solid var(--line);color:var(--sub)}
+.card .meta span.yr{font-family:"Chakra Petch";color:var(--key);border-color:rgba(255,82,71,.4)}
+.card h3{font-size:20px;font-weight:700;line-height:1.45;margin-bottom:6px}
+.card p{margin:0;color:var(--sub);font-size:16px;line-height:1.7}
+.card a{display:inline-block;margin-top:12px;font-size:15px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--key)}
+.card .pl{width:54px;height:54px}
+.card .pl::after{border-left-width:15px;border-top-width:9px;border-bottom-width:9px;margin-left:5px}
+.card .gz{width:34px;height:34px}
+@media(max-width:960px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="works"><div class="wrap">
+  <div class="head">
+    <div><span class="tag">Works</span><h2>작업 영상</h2></div>
+    <p><a href="https://drive.google.com/drive/folders/1D_sCV2UGaA5fqhm0T7kc3X1gGs30FLa9" target="_blank" rel="noopener">전체 원본 Google Drive 폴더 ↗</a></p>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.about blockquote{margin:0;font-family:"Black Han Sans";font-size:clamp(32px,3.8vw,46px);line-height:1.3}
+.about blockquote em{font-style:normal;color:var(--key)}
+.intro{font-size:18px;color:var(--sub);margin:22px 0 0}
+.curve{margin-top:30px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px}
+.curve .t{font-size:13.5px;color:var(--mute);font-weight:500;display:flex;justify-content:space-between}
+.curve svg{width:100%;height:auto;display:block;margin-top:6px}
+.pts{display:grid;gap:12px}
+.pt{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--key);border-radius:8px;padding:20px 24px}
+.pt h3{font-size:19px;font-weight:700;margin-bottom:6px}
+.pt p{margin:0;color:var(--sub);font-size:16.5px}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap about">
+  <div>
+    <span class="tag">About</span>
+    <blockquote>문제를 <em>스스로 해결하는</em><br>데 강점이 있는<br>디자이너입니다.</blockquote>
+    <p class="intro">3D 모델이 실제로 살아 움직이는 듯한 경험을 전달하고 싶은 애니메이터입니다.</p>
+    <div class="curve" aria-hidden="true">
+      <div class="t"><span>Graph Editor · 성장 곡선</span><span class="num">ease in-out</span></div>
+      <svg viewBox="0 0 400 120">
+        <g stroke="#2e3036"><line x1="0" y1="30" x2="400" y2="30"/><line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="90" x2="400" y2="90"/><line x1="100" y1="0" x2="100" y2="120"/><line x1="200" y1="0" x2="200" y2="120"/><line x1="300" y1="0" x2="300" y2="120"/></g>
+        <path d="M14 104 C 90 104, 120 70, 200 62 S 320 18, 386 16" fill="none" stroke="var(--y)" stroke-width="2.5"/>
+        <line x1="14" y1="104" x2="60" y2="104" stroke="#8d9098"/><line x1="386" y1="16" x2="340" y2="16" stroke="#8d9098"/>
+        <line x1="160" y1="66" x2="240" y2="58" stroke="#8d9098"/>
+        <g fill="var(--sel)"><rect x="9" y="99" width="10" height="10" transform="rotate(45 14 104)"/><rect x="195" y="57" width="10" height="10" transform="rotate(45 200 62)"/><rect x="381" y="11" width="10" height="10" transform="rotate(45 386 16)"/></g>
+        <g fill="#c3c5cb"><circle cx="60" cy="104" r="3.5"/><circle cx="340" cy="16" r="3.5"/><circle cx="160" cy="66" r="3.5"/><circle cx="240" cy="58" r="3.5"/></g>
+      </svg>
+    </div>
+  </div>
+  <div class="pts">
+    <div class="pt"><h3>스스로 배우고, 피드백으로 고치기</h3><p>학원이나 과외 없이 스스로 지식을 찾고 고민하며 포트폴리오를 제작했습니다. 자료를 찾아 학습한 뒤 작업하고, 교수님께 피드백을 받아 수정하고, 다시 제작하는 과정을 반복하며 문제를 스스로 해결하는 법을 익혔습니다.</p></div>
+    <div class="pt"><h3>AI를 어떻게 활용할 것인가</h3><p>AI를 활용해 게임을 제작하면서, AI를 작업에 어떻게 활용할 것인가에 대해 깊이 고민해 보았습니다.</p></div>
+    <div class="pt"><h3>다양한 사람들과의 소통</h3><p>2023~2024년 워킹홀리데이로 시드니에서 식당 매니저로 근무했습니다. 영어로 주문·발주·컴플레인 대응 등 고객과의 소통이 중요한 업무를 하며 협업과 문제 해결 능력을 키웠습니다.</p></div>
+    <div class="pt"><h3>앞으로</h3><p>'실제 회사에서는 무엇을 중요하게 여기며 작업하는가?'에 깊은 관심을 갖고 있습니다. 실무자분들과 협업하며 꾸준히 성장하고, 유저가 깊이 몰입하고 감동을 느낄 수 있는 게임을 만드는 데 기여하고 싶습니다.</p></div>
+  </div>
+</div></section>
+
+<style>
+#resume{background:#17181b;border-block:1px solid var(--line)}
+.rs{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,44px)}
+.dope{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.dope .hd{display:flex;justify-content:space-between;padding:10px 20px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--mute);font-weight:500}
+.tl2{list-style:none;margin:0;padding:0}
+.tl2 li{display:grid;grid-template-columns:8em minmax(0,1fr);gap:18px;padding:20px;border-bottom:1px solid var(--line)}
+.tl2 li:last-child{border-bottom:0}
+.tl2 time{font-family:"Chakra Petch";font-weight:700;color:var(--key);font-size:17px;display:flex;gap:10px;align-items:baseline}
+.tl2 time::before{content:"";width:9px;height:9px;background:var(--sel);transform:rotate(45deg) translateY(-2px);flex:none}
+.tl2 b{display:block;font-size:18px;font-weight:700;line-height:1.45;margin-bottom:4px}
+.tl2 p{margin:0;color:var(--sub);font-size:16px;line-height:1.7}
+.insp{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.insp .hd{padding:10px 20px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--mute);font-weight:500}
+.insp .blk{padding:18px 20px;border-bottom:1px solid var(--line)}
+.insp .blk:last-child{border-bottom:0}
+.insp h3{font-size:14px;font-weight:700;color:var(--mute);margin-bottom:10px}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{padding:6px 13px;border-radius:6px;background:var(--panel2);border:1px solid var(--line);font-weight:700;font-size:15px}
+.insp .v{font-family:"Black Han Sans";font-size:28px;line-height:1.2}
+.dl{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:900px){.rs{grid-template-columns:1fr}}
+@media(max-width:520px){.tl2 li{grid-template-columns:1fr;gap:4px}}
+</style>
+<section id="resume"><div class="wrap">
+  <div class="head"><div><span class="tag">Resume</span><h2>이력</h2></div></div>
+  <div class="rs">
+    <div class="dope">
+      <div class="hd"><span>Dope Sheet · 경력과 활동</span><span class="num">4 keys</span></div>
+      <ol class="tl2">
+        <li><time>2026</time><div><b>AI 특화 게임 개발 융합 인재 양성 과정</b><p>서울시 지역성장 인재양성체계(ANCHOR) 지원사업 · 서강대학교. AI를 활용해 1~2주 기한 내에 3인 1팀으로 게임을 개발하는 프로젝트 진행.</p></div></li>
+        <li><time>2025</time><div><b>팀 프로젝트 — 3D 공포게임 제작</b><p>25년 1학기 팀 프로젝트로 3D 공포게임 제작.</p></div></li>
+        <li><time>2024.08</time><div><b>GTQ 1급 취득</b><p>그래픽기술자격 1급.</p></div></li>
+        <li><time>2023–24</time><div><b>식당 매니저 · 호주 시드니</b><p>워킹홀리데이. 영어로 주문·발주·컴플레인 대응 등 매장 운영 업무 전반.</p></div></li>
+      </ol>
+    </div>
+    <div class="insp">
+      <div class="hd">Inspector · 이문영</div>
+      <div class="blk"><h3>툴</h3><div class="tools"><span>3ds Max</span><span>Unreal Engine</span><span>Unity</span><span>Photoshop</span></div></div>
+      <div class="blk"><h3>자격증</h3><div class="v">GTQ 1급</div></div>
+      <div class="blk"><h3>언어</h3><div class="v">한국어 · English</div></div>
+      <div class="blk pdfs"><h3>원본 문서 (PDF)</h3><div class="dl"><a class="btn" href="resume.pdf" target="_blank" rel="noopener">이력서 PDF</a><a class="btn" href="cover-letter.pdf" target="_blank" rel="noopener">자기소개서 PDF</a></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#contact{text-align:center}
+#contact h2{font-size:clamp(38px,5.6vw,64px)}
+#contact p{font-size:18px;color:var(--sub);margin:16px 0 22px}
+#contact .mail{font-family:"Chakra Petch";font-weight:700;font-size:clamp(20px,3vw,30px);word-break:break-all;margin-bottom:26px}
+footer{padding:24px 0;text-align:center;font-size:14px;color:var(--mute);border-top:1px solid var(--line);background:#141518}
+</style>
+<section id="contact"><div class="wrap">
+  <span class="tag">Contact</span>
+  <h2>함께 움직임을 만들어요</h2>
+  <p>포트폴리오 관련 문의는 이메일로 부탁드립니다.</p>
+  <div class="mail">moonyoung010224@naver.com</div>
+  <a class="btn fill" href="mailto:moonyoung010224@naver.com">메일 보내기</a>
+</div></section>
+<footer>© 2026 이문영 Moonyoung Lee</footer>
+
+<script>
+{
+  const works = [
+    {yt:'0R_Hi6Zy_k0', t:'Bike Launcher — AI 3인 팀 게임 개발 인게임', y:'2026', tags:['AI 활용','3인 팀 프로젝트'], d:'AI 특화 게임 개발 과정에서 3인 1팀으로 개발한 게임의 인게임 영상.'},
+    {id:'1UA9LrOyMCXQ-GCbRU9YFgGuJxH64yoXf', t:'Our Desire — 인게임', y:'2025', tags:['팀 프로젝트','3D 공포게임'], d:'25년 1학기 팀 프로젝트로 제작한 3D 공포게임의 인게임 영상.'},
+    {id:'1FtUOGvXBfzqhJkvbzq56ewJeCmM-mBWc', t:'Unreal 시퀀서 시네마틱', y:'2024.11', tags:['Unreal Engine','Sequencer'], d:'언리얼 엔진 시퀀서로 연출한 시네마틱 영상.'}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // claude.ai 미리보기 안에서는 외부 iframe이 막혀 있으므로 Drive 새 탭으로 연다.
+  const canEmbed = !/claude|anthropic/i.test(location.hostname);
+  const view = w => w.yt ? `https://www.youtube.com/watch?v=${w.yt}` : `https://drive.google.com/file/d/${w.id}/view`;
+  const gizmo = '<svg class="gz" viewBox="0 0 44 44" aria-hidden="true"><line x1="14" y1="30" x2="38" y2="30" stroke="#ff5247" stroke-width="2.5"/><line x1="14" y1="30" x2="14" y2="6" stroke="#7bd88f" stroke-width="2.5"/><line x1="14" y1="30" x2="4" y2="40" stroke="#5aa9ff" stroke-width="2.5"/><circle cx="14" cy="30" r="3" fill="#fff"/></svg>';
+
+  document.getElementById('grid').innerHTML = works.map(w => `
+    <article class="card">
+      <div class="player" ${w.yt ? `data-yt="${esc(w.yt)}"` : `data-id="${esc(w.id)}"`}></div>
+      <div class="body">
+        <div class="meta"><span class="yr">${esc(w.y)}</span>${w.tags.map(x => `<span>${esc(x)}</span>`).join('')}</div>
+        <h3>${esc(w.t)}</h3>
+        <p>${esc(w.d)}</p>
+        <a href="${esc(view(w))}" target="_blank" rel="noopener">${w.yt ? 'YouTube' : 'Drive'}에서 보기 ↗</a>
+      </div>
+    </article>`).join('');
+
+  for (const p of document.querySelectorAll('.player')) {
+    const yt = p.dataset.yt, id = p.dataset.id;
+    const w = yt ? {yt} : {id};
+    const b = document.createElement('button');
+    b.className = 'poster' + (canEmbed ? '' : ' grid');
+    b.setAttribute('aria-label', '영상 재생');
+    if (canEmbed) b.style.backgroundImage = yt ? `url(https://i.ytimg.com/vi/${yt}/hqdefault.jpg)` : `url(https://drive.google.com/thumbnail?id=${id}&sz=w1280)`;
+    b.innerHTML = `<span class="safe"></span>${gizmo}<span class="pl"></span>`;
+    b.addEventListener('click', () => {
+      if (!canEmbed) { window.open(view(w), '_blank', 'noopener'); return; }
+      const f = document.createElement('iframe');
+      f.src = yt ? `https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0&playsinline=1` : `https://drive.google.com/file/d/${id}/preview`;
+      f.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.title = '포트폴리오 영상';
+      p.replaceChildren(f);
+    });
+    p.appendChild(b);
+  }
+  if (!canEmbed) document.querySelector('.pdfs')?.remove();
+
+  // 타임라인 내비게이션: 섹션 = 키프레임, 스크롤 = 플레이헤드
+  const secs = [['top','릴'],['works','작업'],['about','소개'],['resume','이력'],['contact','연락']];
+  const tl = document.getElementById('tl'), ph = document.getElementById('ph'), fr = document.getElementById('fr');
+  const pos = i => 8 + i * (84 / (secs.length - 1));
+  tl.insertAdjacentHTML('beforeend', secs.map(([id, n], i) => `<a class="k" href="#${id}" style="left:${pos(i)}%"><span>${n}</span></a>`).join(''));
+  const keys = [...tl.querySelectorAll('.k')];
+  const els = secs.map(([id]) => document.getElementById(id));
+  const update = () => {
+    const y = scrollY + innerHeight * 0.35;
+    const tops = els.map(e => e.getBoundingClientRect().top + scrollY);
+    let i = 0;
+    while (i < tops.length - 1 && y >= tops[i + 1]) i++;
+    let f = i < tops.length - 1 ? (y - tops[i]) / (tops[i + 1] - tops[i]) : 0;
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) { i = secs.length - 1; f = 0; }
+    f = Math.max(0, Math.min(1, f));
+    const x = i < secs.length - 1 ? pos(i) + f * (pos(i + 1) - pos(i)) : pos(i);
+    ph.style.left = x + '%';
+    fr.textContent = String(Math.round(((x - 8) / 84) * 300)).padStart(4, '0');
+    keys.forEach((k, j) => k.classList.toggle('on', j === i));
+  };
+  addEventListener('scroll', update, {passive: true});
+  addEventListener('resize', update);
+  update();
+}
+</script>
+</body>
+</html>
